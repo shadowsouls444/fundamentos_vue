@@ -1,0 +1,5 @@
+ref() es una forma de trabajar con la reactividad en vue (para que algo sea rastreable)
+--> Pueden contener cualquier tipo de valor
+
+se tiene que importar
+import { ref } from 'vue'

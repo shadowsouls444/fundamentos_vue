@@ -1,0 +1,28 @@
+Las directivas son atributos especiales con el prefijo v-
+El trabajo de una directiva es aplicar actualizaciones de forma reactiva al DOM
+
+**MODIFICAR DIRECTAMENTE UNA PROPIEDAD HTML
+:style="color"
+v-bind:style="color"
+
+**CONDICIONALES:
+
+(Destruyen el elemento)
+v-if
+v-else-if
+v-else
+
+(Aun existe en el DOM)
+v-show --> se usa para mostrar o ocultar un elemento de la plantilla, solo cambia la propiedad display CSS del elemento
+
+v-for --> se usa para iterar sobre una lista de elementos
+
+v-for v-if --> v-if tiene una prioridad mas alta que el v-for
+
+**EVENTOS
+
+(tiene modificadores tambien con .middle, .right, .left)
+
+con el .prevent evita el evento que se hace por defecto (se usa en formulario)
+v-on:click="nombre_metodo()"
+@click="nombre_metodo()"

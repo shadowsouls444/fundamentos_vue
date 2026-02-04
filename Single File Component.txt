@@ -1,0 +1,19 @@
+Vue.js funciona principalmente sobre Single File Components (SFC).
+
+contienen todo el componente en un solo archivo.
+
+Un SFC es un archivo .vue que normalmente tiene 3 secciones:
+
+<template>
+  <!-- HTML del componente -->
+</template>
+
+<script>
+export default {
+  // lógica del componente
+}
+</script>
+
+<style scoped>
+/* estilos del componente */
+</style>
